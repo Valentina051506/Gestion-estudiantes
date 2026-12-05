@@ -5,8 +5,6 @@ Aplicación web para registrar estudiantes y consultarlos en una tabla, hecha co
 <!-- Cuando actives GitHub Pages, quita los comentarios de la línea de abajo y revisa que el enlace abra -->
 <!-- 🔗 **Probar la aplicación:** https://valentina051506.github.io/Gestion-estudiantes/ -->
 
-![Captura de la aplicación](captura.png)
-<!-- Agrega una captura de la app en la raíz del repo con el nombre captura.png -->
 
 ## ✨ Funcionalidades
 
